@@ -1,179 +1,118 @@
- 
-<h1 align="left">Hi, I'm Hrishikesh 👋</h1>
+# Hrishikesh Vuppala
 
-<h3 align="left">I build software that thinks, learns, and works.</h3>
+### Full-Stack Developer · AI Systems Builder · Product Experimenter
 
-<p align="left">
-  Computer Science Student · AI & Full-Stack Developer · Open-Source Enthusiast
-</p>
+I build software across AI engineering, backend systems, and full-stack product development. My interests range from agentic workflows and LLM infrastructure to practical applications, automation, and developer tools.
 
-<p align="left">
-  Turning ideas into intelligent products — exploring the intersection of AI engineering, software development, and automation.
-</p>
+I learn by building: shipping prototypes, testing ideas, participating in hackathons, and exploring how intelligent systems can solve real problems.
 
-<p align="left">
-  <a href="https://github.com/Lucky-1608">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="https://www.linkedin.com/in/vuppala-hrishikesh-b35460367/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:">
-    <img src="https://img.shields.io/badge/Let's%20Connect-0D9488?style=flat&logo=minutemailer&logoColor=white" alt="Connect"/>
-  </a>
-</p>
+[GitHub](https://github.com/Lucky-1608) · [LinkedIn](https://www.linkedin.com/in/vuppala-hrishikesh-b35460367/)
 
 ---
 
-## A little about me
+## What I work on
 
-I'm a Computer Science student interested in building practical software that solves real problems.
+- **AI engineering:** LLM applications, model routing, retrieval, document intelligence, evaluation, and guardrails.
+- **Agentic systems:** Tool use, orchestration, multi-agent workflows, memory, and human-in-the-loop execution.
+- **Backend engineering:** APIs, data systems, authentication, queues, and service architecture.
+- **Full-stack development:** TypeScript, React, Next.js, and end-to-end product interfaces.
+- **Applied ML:** Ranking, classification, computer vision workflows, and model-assisted decision systems.
+- **Automation & product building:** Integrations, internal tools, and workflow-focused applications.
 
-I enjoy experimenting with AI models, developing full-stack applications, exploring open-source technologies, and turning early-stage ideas into working products.
+## Project catalogue
 
-My approach is simple: **learn by building, improve through experimentation, and share what I create.**
+Project labels are intentional: a repository or prototype is not the same thing as a concept discussed during planning. The status below reflects the evidence available in my public/private GitHub repositories and project discussions; it is not a claim that every listed project is production-ready.
 
-- Building AI-powered applications and intelligent systems.
-- Exploring LLMs, AI agents, RAG, and model orchestration.
-- Developing full-stack applications and automation workflows.
-- Exploring open-source projects and contributing to the developer ecosystem.
-- Participating in hackathons and building projects beyond the classroom.
+### AI infrastructure, agents & developer tools
 
-**Currently focused on:** AI Engineering · Agentic Systems · Full-Stack Development · Open Source
-
-## What I'm exploring
-
-| Area | Current interests |
-|---|---|
-| AI Engineering | LLMs, RAG, embeddings, model evaluation, guardrails |
-| AI Agents | Tool calling, agent orchestration, multi-agent systems |
-| Backend Engineering | APIs, PostgreSQL, authentication, system design |
-| Full-Stack Development | React, TypeScript, JavaScript, application architecture |
-| Automation | Workflow automation, API integrations, intelligent pipelines |
-| Open Source | Developer tools, AI infrastructure, model harnesses |
-
-## Selected projects
-
-A selection of projects, experiments, and open-source explorations from my GitHub.
-
-### Projects I've built
-
-| Project | Description | Tech |
+| Project | Status | What it is |
 |---|---|---|
-| [Jarvis](https://github.com/Lucky-1608/Jarvis) | A self-hosted AI operating system and digital secretary exploring autonomous workflows, communication integrations, and multi-model failover. | Python, AI, APIs |
-| [AI-Powered Document Analysis & Extraction](https://github.com/Lucky-1608/AI-Powered-Document-Analysis-Extraction) | An AI-based document processing project focused on extracting and analyzing information from documents. | Python, AI |
-| [Second Brain](https://github.com/Lucky-1608/second_brain) | A personal knowledge-management project built around organizing and connecting information. | TypeScript |
-| [Resume Analyzer and Ranker](https://github.com/Lucky-1608/Resume-analyzer-and-ranker) | A project exploring AI-assisted resume analysis and candidate ranking. | Python |
-| [FEG Hackathon 2026 – Confidence Layer](https://github.com/Lucky-1608/feg-hackathon-2026-confidence_layer) | A hackathon project exploring confidence and quality signals in AI-driven workflows. | Python |
+| [Model Router — Universal AI Gateway](https://github.com/Lucky-1608/model-router) | **Public repository · Built / iterating** | A self-hosted gateway for multi-provider LLM access, model routing, API-key rotation, fallbacks, tool/MCP orchestration, and an operational dashboard. |
+| Conduit-Mesh | **Private repository · In development** | A Rust-based proxy concept for routing requests from AI coding agents to multiple model providers, with CLI wrappers and a React telemetry dashboard. Private repository; no public link. |
+| [Jarvis OS](https://github.com/Lucky-1608/Jarvis) | **Public repository · Built / iterating** | A self-hosted AI assistant project with a multi-provider model cascade, persistent memory, scheduled tasks, messaging integrations, device connectivity, and verifiable action records. |
+| [Agentlytics](https://github.com/Lucky-1608/agentlytics) | **Public fork · Exploration** | A codebase exploring analytics for AI coding-agent activity and developer workflows. This is a fork, not an original project authored from scratch. |
+| [Gemini CLI](https://github.com/Lucky-1608/gemini-cli) | **Public fork · Exploration** | Exploration of terminal-based AI agent tooling. This is a fork of an existing project. |
+| [OpenCode](https://github.com/Lucky-1608/opencode) | **Public fork · Exploration** | Exploration of an open-source AI coding agent and its architecture. This is a fork, not an original implementation. |
+| Open-Source Model Harness / Model Guard | **Concept · Planned** | A proposed model wrapper focused on structured outputs, tool execution, validation, safety checks, and evaluation. Discussed as a long-term resume project; not represented as built. |
 
-### Open-source explorations
+### Applied AI & machine learning
 
-| Repository | What I'm exploring |
-|---|---|
-| [SinkProof](https://github.com/Lucky-1608/SinkProof) | Executable contracts for telemetry pipelines, OpenTelemetry, and mutation testing. |
-| [Agentlytics](https://github.com/Lucky-1608/agentlytics) | Analytics for AI coding-agent workflows and developer productivity. |
-| [Gemini CLI](https://github.com/Lucky-1608/gemini-cli) | Terminal-based AI agent workflows. |
-| [OpenCode](https://github.com/Lucky-1608/opencode) | Open-source AI coding-agent architecture. |
+| Project | Status | What it is |
+|---|---|---|
+| [AI-Powered Document Analysis & Extraction](https://github.com/Lucky-1608/AI-Powered-Document-Analysis-Extraction) | **Public repository · Built / iterating** | An intelligent document-processing API for PDF, DOCX, and image inputs, combining text extraction, OCR, NLP, summarization, entity extraction, and multi-provider LLM fallback. |
+| [Resume Analyzer and Ranker](https://github.com/Lucky-1608/Resume-analyzer-and-ranker) | **Public repository · Hackathon / challenge project** | A deterministic candidate-ranking pipeline designed for large-scale screening with lexical retrieval, skill coverage, evidence-coherence signals, honeypot screening, and grounded explanations. |
+| AI Product Image Generator | **Kaggle competition project · Experiment** | Work on the AI Product Image Generator V challenge, exploring Stable Diffusion, prompt engineering, image-generation workflows, and a Gradio interface. No public repository link verified. |
+| ML Prediction Pipeline | **In progress · Not publicly linked** | An end-to-end machine-learning pipeline discussed around EDA, feature engineering, model training, evaluation, and a Flask API. The repository was not located during this link check. |
 
-*Note: Open-source explorations above are forks, not projects originally authored by me.*
+### Hackathons & challenge work
 
-### Coursework & programming practice
+| Project | Status | What it is |
+|---|---|---|
+| [Confidence Layer — FEG Innovation Hackathon 2026](https://github.com/Lucky-1608/feg-hackathon-2026-confidence_layer) | **Public repository · Hackathon project** | A safety-constrained decision engine for session quality and session-to-action conversion, designed around identifying information gaps rather than pressuring users. |
+| SceneSense AI | **Hackathon project · Shortlisted** | A film-production AI concept covering persistent character memory, multimodal scene intent and visual planning, feasibility/risk prediction, and semantic footage search. Shortlisted for an offline hackathon; no public repository link verified. |
+| OpenEnv Mini RL Environment | **Hackathon exploration · Prototype planning** | An environment idea explored for a Scaler hackathon, focused on building a small reinforcement-learning environment. No public repository link verified. |
+| Candidate Ranking — India Runs / Data & AI Challenge | **Public repository · Challenge submission** | The repository documents a CPU-only candidate-ranking system for a large candidate pool, with reproducible scoring and a submission pipeline. |
 
-- [Command Line Interfaces and Scripting](https://github.com/Lucky-1608/command-line-interfaces-and-scripting-SGA-1)
-- [Staff Graded Assignment 2](https://github.com/Lucky-1608/Staff_Graded_Assiginment-2)
+### Full-stack products, platforms & client work
 
-## Technologies & tools
+| Project | Status | What it is |
+|---|---|---|
+| [V_Nexus / LifeOS](https://github.com/Lucky-1608/V_Nexus) | **Private repository · Product in development** | A personal operating-system concept bringing productivity, knowledge management, finance, and AI-assisted workflows into one platform. Repository is private; implementation maturity is not independently verified here. |
+| [Restaurant QR Ordering MVP](https://github.com/Lucky-1608/Restaurant-QR-Ordering-MVP) | **Private repository · MVP work** | A restaurant ordering workflow discussed around QR menus, customer ordering, owner and kitchen portals, order tracking, billing, and receipt printing. |
+| Summit Ridge Roofing website | **Public repository · Website template / implementation** | A Whop-hosted roofing-business website template demonstrating service pages, lead capture, checkout/deposits, invoicing flows, and conversion tracking. [Live demo](https://summitridge-us.whop.site). |
+| Veerabhadra Pooja Store | **Client project exploration · Requirements/design** | An e-commerce concept for pooja products and rentals, including product categories, admin operations, order history, and customer notifications. |
+| ARA Spa website redesign | **Client project exploration · Requirements/design** | A premium spa website brief covering service presentation, booking journeys, QR booking, mobile experience, and search visibility. |
+| Fashion e-commerce platform | **Product concept · Requirements/design** | A Gen-Z-oriented commerce concept with product discovery, storefront UX, and SEO/AEO/GEO planning. |
+| Student Council website | **Website concept · Requirements** | A college portal concept including student-facing information and complaint submission workflows. |
+| Gen AI Club website | **Website concept · Requirements** | A club website concept for presenting activities, resources, events, and community information. |
+| Launchpad Forge Agency OS | **Internal product concept · Planning** | An agency operations platform explored around CRM, projects, finance, automation, and AI, with NocoBase considered as its foundation. |
 
-### Programming languages
+### Product concepts & early explorations
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,c,js,ts,html,css,bash" alt="Python, C, JavaScript, TypeScript, HTML, CSS and Bash"/>
-</p>
+These are ideas and planning discussions, not completed software projects.
 
-### Frameworks, databases & infrastructure
+| Concept | Status | What I explored |
+|---|---|---|
+| SwarmHire / HireFlow AI / Talentlens AI | **Concept only · Not built** | A proposed AI-assisted hiring and talent workflow. It was discussed at the architecture/planning stage and was not started as a built product. |
+| PlantPal | **Class-project idea · Not built** | A smart plant-care concept. |
+| DeadlineIQ | **Class-project SaaS idea · Not built** | A deadline and task-management product concept. |
+| Universal AI Gateway (early exploration) | **Concept evolved into a repository** | The initial gateway idea evolved into the public [Model Router](https://github.com/Lucky-1608/model-router) and the separate private Conduit-Mesh work. |
+| Arduino / ESP32 AI experiments | **Exploration · Ideas only** | Brainstorming small AI-related systems and framework ideas using available Arduino and ESP32 boards, without assuming extra hardware or a completed build. |
+| Personal Second Brain | **Exploration · Early repository** | A knowledge-management direction involving Obsidian and capturing context from development tools. The public [second_brain repository](https://github.com/Lucky-1608/second_brain) currently has a default Next.js starter README, so I am not presenting the full second-brain system as completed. |
 
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nodejs,postgres,supabase,git,github,docker,linux" alt="React, Node.js, PostgreSQL, Supabase, Git, GitHub, Docker and Linux"/>
-</p>
+## Other repositories
 
-### AI ecosystem
+- [Command Line Interfaces and Scripting — SGA 1](https://github.com/Lucky-1608/command-line-interfaces-and-scripting-SGA-1) — coursework.
+- [Staff Graded Assignment 2](https://github.com/Lucky-1608/Staff_Graded_Assiginment-2) — coursework.
 
-<p>
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Google%20Gemini-4285F4?style=flat&logo=googlegemini&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat&logo=huggingface&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Ollama-000000?style=flat&logo=ollama&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Groq-F55036?style=flat&logo=groq&logoColor=white"/>
-  <img src="https://img.shields.io/badge/OpenRouter-6467F2?style=flat&logoColor=white"/>
-</p>
+## Technology I use and explore
 
-### Development environment
+**Languages**  
+Python · TypeScript · JavaScript · C · Rust · Kotlin · SQL
 
-<p>
-  <img src="https://skillicons.dev/icons?i=vscode,windows,linux,github,git" alt="VS Code, Windows, Linux, GitHub and Git"/>
-</p>
+**Frontend & application development**  
+React · Next.js · Node.js · FastAPI · Flask
 
-*My toolkit evolves as I experiment with new technologies and build new projects.*
+**Data & infrastructure**  
+PostgreSQL · Redis · Supabase · pgvector · Docker · Git · Linux
 
-## Learning & development
+**AI / ML ecosystem**  
+LLMs · RAG · embeddings · OCR · NLP · model routing · tool calling · MCP · Hugging Face · OpenAI · Gemini · OpenRouter · Ollama · Groq · NVIDIA NIM
 
-I'm continuously working to strengthen my engineering fundamentals while exploring emerging technologies.
+*This list includes technologies used in repositories as well as tools explored in projects; it does not imply production-level experience with every item.*
 
-Some areas I'm investing time in:
-
-- Designing reliable LLM-powered applications.
-- Building AI agents that can use tools and execute workflows.
-- Understanding model evaluation, validation, and safety.
-- Developing scalable backend services and APIs.
-- Exploring vector databases, embeddings, and retrieval systems.
-- Understanding software architecture and open-source development.
-
-## Education
+## Education & learning
 
 **NxtWave Institute of Advanced Technologies (NIAT)**  
 B.S. Computer Science · 2025–2029
 
-## Certifications
+I continue to strengthen my fundamentals through coursework, independent builds, hackathons, and practical experimentation.
 
-- Basics of Python — Infosys Springboard
-- C Programming Course — Infosys Springboard
-- AI for Beginners — HP LIFE
-- Generative AI Course Completion — upGrad KnowledgeHut
+## Connect
 
-## GitHub activity
+- GitHub: [@Lucky-1608](https://github.com/Lucky-1608)
+- LinkedIn: [Hrishikesh Vuppala](https://www.linkedin.com/in/vuppala-hrishikesh-b35460367/)
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Lucky-1608&show_icons=true&hide_border=true&theme=default" height="165" alt="GitHub statistics"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lucky-1608&layout=compact&hide_border=true&theme=default" height="165" alt="Most used languages"/>
-</p>
+---
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Lucky-1608&hide_border=true&theme=transparent" alt="GitHub contribution streak"/>
-</p>
-
-## Beyond the code
-
-I believe some of the best learning happens outside structured coursework.
-
-I enjoy:
-- Exploring new AI tools and open-source technologies.
-- Building experimental projects and prototypes.
-- Participating in hackathons and developer communities.
-- Exploring ideas that could become useful products.
-
-## Let's connect
-
-I'm always interested in connecting with developers, AI enthusiasts, open-source contributors, and people building interesting things.
-
-<p align="left">
-  <a href="https://github.com/Lucky-1608">
-    <img src="https://img.shields.io/badge/GitHub-Explore%20my%20work-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/vuppala-hrishikesh-b35460367/">
-    <img src="https://img.shields.io/badge/LinkedIn-Let's%20connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-</p>
-
-<p align="center">
-  <i>Build with curiosity. Learn by experimenting. Ship with purpose.</i>
-</p>
+<p align="center"><i>Build with curiosity. Validate with evidence. Ship with purpose.</i></p>
