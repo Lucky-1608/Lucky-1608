@@ -108,6 +108,19 @@ B.S. Computer Science · 2025–2029
 
 I continue to strengthen my fundamentals through coursework, independent builds, hackathons, and practical experimentation.
 
+## GitHub activity
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Lucky-1608&show_icons=true&hide_border=true&theme=default" height="165" alt="GitHub statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lucky-1608&layout=compact&hide_border=true&theme=default" height="165" alt="Most used languages" />
+</p>
+
+<p align="center">
+  <a href="https://git.io/streak-stats">
+    <img src="https://streak-stats.demolab.com/?user=Lucky-1608&hide_border=true&theme=default" alt="GitHub contribution streak" />
+  </a>
+</p>
+
 ## Connect
 
 - GitHub: [@Lucky-1608](https://github.com/Lucky-1608)
