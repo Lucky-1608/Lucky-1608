@@ -103,8 +103,9 @@ LLMs · RAG · embeddings · OCR · NLP · model routing · tool calling · MCP 
 
 ## Education & learning
 
-**NxtWave Institute of Advanced Technologies (NIAT)**  
-B.S. Computer Science · 2025–2029
+**BITS Pilani** · B.Sc. in Computer Science · 2025–2028
+
+**NxtWave Institute of Advanced Technologies (NIAT)** · Technology training · 2025–2029
 
 I continue to strengthen my fundamentals through coursework, independent builds, hackathons, and practical experimentation.
 
